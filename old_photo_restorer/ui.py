@@ -5,7 +5,6 @@ from __future__ import annotations
 import gradio as gr
 
 from .config import APP_TITLE, CMP_HEIGHT_FALLBACK, IMG_HEIGHT_FALLBACK
-from .css import CSS
 from .image_ops import inspect_image
 from .restoration import batch_enhance, clear_all, enhance_single, preset_bundle
 
@@ -28,7 +27,7 @@ def make_image(label: str, interactive: bool, height_px: int, elem_id: str | Non
 
 
 def build_demo() -> gr.Blocks:
-    with gr.Blocks(title=APP_TITLE, css=CSS) as demo:
+    with gr.Blocks(title=APP_TITLE) as demo:
         gr.HTML(f"<div id='hero'><div id='titlebar'>{APP_TITLE}</div></div>")
 
         st_prev_tmp_path = gr.State(value=None)

@@ -66,6 +66,17 @@ footer, .footer, .gradio-footer, #footer { display:none !important; }
 
 .image-panel .gr-image, .image-panel img{ border-radius: 12px !important; }
 
+/* Gradio 6 nests each group inside a wrapper that carries the same classes. */
+.panel .panel{
+  border: 0 !important;
+  padding: 0;
+  background: none !important;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+#img_in, #img_out{ border-width: 0 !important; }
+
 button.primary{
   background: linear-gradient(90deg, rgba(124,58,237,0.95), rgba(59,130,246,0.95)) !important;
   border: 0 !important;
